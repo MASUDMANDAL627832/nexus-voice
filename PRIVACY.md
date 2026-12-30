@@ -1,0 +1,1 @@
+No internet permission, analytics or saved conversations. Recent replies are held in memory only and cleared when the service is turned off. Your chosen TTS engine handles the text under its own settings.
